@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="700" viewBox="0 0 500 700">
+  <rect width="500" height="700" fill="#fffaf5"/>
+  <rect x="45" y="45" width="410" height="610" rx="24" fill="#ead7c0" stroke="#0d0c72" stroke-width="8"/>
+  <text x="250" y="330" text-anchor="middle" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#0d0c72">BookWorm</text>
+  <text x="250" y="390" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#1f1f1f">Sem capa</text>
+</svg>
